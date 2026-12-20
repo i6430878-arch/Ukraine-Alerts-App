@@ -1,0 +1,10 @@
+{
+  "name": "ua-alerts-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Карта повітряних тривог із push-сповіщеннями",
+  "scripts": { "start": "node server.js", "test": "node test/run.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "web-push": "^3.6.7" }
+}
